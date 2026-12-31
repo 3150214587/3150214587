@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.png" width="100%" alt="MR. K — 琥珀研究所 | Amber Lab">
+<img src="assets/header-animated.gif" width="100%" alt="MR. K — 琥珀研究所 | Amber Lab">
 
 **車輛工程研究生 · 多領域開源探索者 · 業餘創作者**  
 *Vehicle engineering graduate researcher · Open-source explorer · Hobbyist creator*
@@ -8,7 +8,7 @@
 **以工程方法理解世界，用程式實現好奇心。**  
 *Understand the world through engineering. Make curiosity tangible through code.*
 
-<img src="assets/mission-control.svg" width="100%" alt="黑金琥珀研究所任務控制台 | Amber Lab Mission Control: battery science, AI, gaming, culture, fintech, creative tech">
+<img src="assets/mission-control-animated.gif" width="100%" alt="黑金琥珀研究所任務控制台 | Amber Lab Mission Control: battery science, AI, gaming, culture, fintech, creative tech">
 
 </div>
 
