@@ -1,51 +1,85 @@
 <div align="center">
 
-<img src="assets/header.png" width="100%" alt="MR. K — 琥珀電池研究所 | Amber Battery Lab">
+<img src="assets/header.png" width="100%" alt="MR. K — 琥珀研究所 | Amber Lab">
 
-<br>
+**車輛工程研究生 · 多領域開源探索者 · 業餘創作者**  
+*Vehicle engineering graduate researcher · Open-source explorer · Hobbyist creator*
 
-<img src="assets/status.png" width="100%" alt="電池研究 Battery Modeling · 科學運算 Scientific Computing · 開源開發 Open Source">
+**以工程方法理解世界，用程式實現好奇心。**  
+*Understand the world through engineering. Make curiosity tangible through code.*
 
-**以工程方法理解電池，以可重現的程式解決科研問題。**  
-*Understand batteries through engineering. Solve research problems with reproducible code.*
+<img src="assets/field-map.svg" width="100%" alt="六大探索領域：電池科研、AI 工具、遊戲、傳統文化、金融科技、生活與數位創作">
 
 </div>
 
-## ◇ 研究員檔案 ｜ Researcher Profile
+## ◇ 01｜研究員檔案 · Researcher Profile
 
-> 車輛工程研究生 · 動力電池建模與狀態估測 · 科學軟體與開源貢獻  
-> Graduate researcher in vehicle engineering · Battery modeling and state estimation · Scientific software and open-source contributions
+我的主線是新能源汽車與動力電池研究，但我的興趣不只在實驗室：我也喜歡 AI、開源軟體、遊戲模組、金融科技、傳統術數與數位創作。  
+*My primary focus is electric vehicles and battery research, with interests spanning AI, open-source software, game mods, fintech, traditional divination and digital creativity.*
 
-- **電池研究｜Battery Research** — 等效電路模型、靜置電壓恢復、參數辨識與 OCV–SOC 特性研究。  
-  Equivalent-circuit models, voltage relaxation, parameter identification and OCV–SOC characterization.
-- **科學運算｜Scientific Computing** — 資料驗證、可重現的數值運算流程與科研繪圖。  
-  Data validation, reproducible numerical workflows and scientific visualization.
-- **開源工程｜Open-source Engineering** — 將科研及實際使用中的問題，轉化為可測試、可追溯的改進。  
-  Turn practical research and software problems into documented, testable improvements.
+- 🔋 **科研主線｜Research:** 等效電路模型、電壓恢復、參數辨識與 OCV–SOC。 / Equivalent-circuit models, voltage relaxation, parameter identification and OCV–SOC.
+- 🧪 **工程方法｜Engineering:** 可重現的數值流程、資料驗證、測試與科研繪圖。 / Reproducible numerical workflows, data validation, testing and visualization.
+- 🌒 **興趣探索｜Exploration:** 用程式把各種好奇心變成自己的小工具。 / Building small tools that turn curiosity into practical experiments.
 
-## ◇ 專案圖鑑 ｜ Featured Projects
+## ◇ 02｜自有專案 · Featured Projects
 
-| 專案 / Project | 說明 / Description |
+| 專案 / Project | 領域 / What it does |
 | :--- | :--- |
-| ⚡ [Battery Figure Toolbox](https://github.com/3150214587/battery-figure-toolbox) | 本機優先的電池與電化學科研繪圖工具、可重現匯出。<br>Local-first battery/electrochemistry plotting and reproducible exports. |
+| ⚡ [Battery Figure Toolbox](https://github.com/3150214587/battery-figure-toolbox) | 電池與電化學科研繪圖、可重現匯出。<br>Local-first scientific plotting and reproducible exports. |
 | ✦ [清源學術 · Qingyuan Academic Skill](https://github.com/3150214587/qingyuan-academic-skill) | 以證據為本的學術研究與寫作工作流程。<br>Evidence-first academic research and writing workflows. |
-| 🖥️ [Codex Session Toolkit](https://github.com/3150214587/codex-session-toolkit) | Codex 會話歷史檢查、修復與整理的 Python 圖形工具。<br>A Python GUI for Codex session history inspection and repairs. |
+| 🖥️ [ChatGPT Virtual Scroll](https://github.com/3150214587/chatgpt-virtual-scrollGPT-) | 長對話虛擬捲動與網頁效能優化。<br>Virtual scrolling for long ChatGPT conversations. |
+| 🧰 [Codex Session Toolkit](https://github.com/3150214587/codex-session-toolkit) | Codex 會話歷史檢查、修復及整理的 Python 圖形工具。<br>Python GUI for Codex history inspection and repair. |
+| 🎮 [Traffic Plow · 開路先鋒](https://github.com/3150214587/gta6-traffic-plow) | GTA VI 單人遊戲模組與雙語介面實驗。<br>Single-player GTA VI mod and bilingual interface experiment. |
 
-## ◇ 開源任務 ｜ Upstream Contributions
+## ◇ 03｜探索地圖 · Exploration Map
 
-| 上游專案 / Upstream | 已提交的工作 / Submitted Work |
+這些是正在學習、使用或研究的領域；列出的 Fork 及上游專案並非我的原創作品。  
+*These are fields and projects I explore; forks and upstream repositories are not claimed as my own work.*
+
+| 領域 / Field | 探索內容 / Focus |
 | :--- | :--- |
-| [ECSHackWeek / impedance.py](https://github.com/ECSHackWeek/impedance.py) | [PR #344](https://github.com/ECSHackWeek/impedance.py/pull/344) · 處理盆地跳躍最佳化中的無效數值試算。<br>Handling invalid numerical trials during basin-hopping optimization. |
-| [ACDevkit / Kerosene](https://github.com/ACDevkit/Kerosene) | [PR #619](https://github.com/ACDevkit/Kerosene/pull/619) · 翻譯佔位符回退；[PR #609](https://github.com/ACDevkit/Kerosene/pull/609) · 雙語本地化。<br>Translation-placeholder fallback and bilingual localization. |
+| **🔋 電池科研 · Battery Science** | 電化學阻抗、電池資料分析、科學計算。<br>[impedance.py](https://github.com/ECSHackWeek/impedance.py) · [Research Starter Kit](https://github.com/3150214587/Research-Starter-Kit) (fork). |
+| **🤖 AI 與開發工具 · AI & Developer Tools** | Agent、瀏覽器擴充功能、本機模型、研究工作流與自動化。<br>[OpenClaw](https://github.com/openclaw/openclaw) · [Gemini Voyager](https://github.com/3150214587/gemini-voyager) (fork) · [Qwen](https://github.com/QwenLM/Qwen3.8). |
+| **🎮 遊戲與硬體 · Gaming & Hardware** | 遊戲模組、本地化、效能探索、PC 硬體與穿戴裝置。<br>[Kerosene](https://github.com/ACDevkit/Kerosene) · [MiBandBLE](https://github.com/3150214587/MiBandBLE) (fork). |
+| **☯ 傳統文化與術數 · Traditional Culture & Divination** | 八字、紫微斗數、合婚與歷法排盤的數位化；個人命理平台正在私有開發中。<br>BaZi, Zi Wei Dou Shu, compatibility and calendar algorithms; a private personal platform in development. [ziwei-doushu](https://github.com/3150214587/ziwei-doushu) (fork). 傳統文化探索，並非科學預測。 / Cultural exploration, not scientific prediction. |
+| **📊 金融科技 · Fintech** | 量化策略、強化學習、金融資料處理與市場視覺化。<br>Research and educational exploration: [DRL-MultiFactorTrading](https://github.com/3150214587/DRL-MultiFactorTrading) · [stock_datasource](https://github.com/3150214587/stock_datasource) · [OpenStock](https://github.com/3150214587/OpenStock) · [OpenAlice](https://github.com/3150214587/OpenAlice-gupiao) (forks). |
+| **🌙 生活與創作 · Life & Creative Tech** | 二次元美學、羽毛球、音樂、影像生成、語音合成與數位創作。<br>Anime aesthetics, badminton, music, image generation, speech synthesis and digital creativity. |
+
+<details>
+<summary><b>更多感興趣的開源技術 ｜ More on my technology radar</b></summary>
+
+- **生成式 AI / Generative AI:** [Qwen Image](https://github.com/QwenLM/Qwen-Image-2.1), [MOSS-Image](https://github.com/OpenMOSS/MOSS-Image), [Wan](https://github.com/Wan-Video/Wan2.2), [LTX-2](https://github.com/Lightricks/LTX-2).
+- **語音與音樂 / Speech & Music:** [Fish Speech](https://github.com/fishaudio/fish-speech), [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), [ACE-Step](https://github.com/ACE-Music/ACE-Step-1.5), [CyreneMusic](https://github.com/3150214587/CyreneMusic) (fork).
+- **傳統文化資料 / Traditional culture resources:** [niehaixia](https://github.com/3150214587/niehaixia)（公開傳統知識整理庫 / public knowledge-resource repository；僅文化和文獻探索，不作醫療建議 / cultural and textual exploration, not medical advice）。
+- **研究與生活工具 / Research & Personal Tools:** [lieflat-charts](https://github.com/3150214587/lieflat-charts) (fork), [Research Starter Kit](https://github.com/3150214587/Research-Starter-Kit) (fork), [MiBandBLE](https://github.com/3150214587/MiBandBLE) (fork).
+- **AI 系統與工程 / AI Systems & Engineering:** Agent orchestration, local-first tools, reproducibility, security review, browser tooling.
+
+以上為技術興趣或收藏的上游專案，不代表已完成所有專案的開發或驗證。 / These are interests and upstream projects, not claims of authorship or completed implementations.
+
+</details>
+
+## ◇ 04｜開源任務 · Upstream Contributions
+
+### 🏅 上游版本致謝 / Release credit
+
+[Kerosene v0.15.6-alpha](https://github.com/ACDevkit/Kerosene/releases/tag/v0.15.6-alpha) 的發佈紀錄列出我對跨語系搜尋的改進 [#610](https://github.com/ACDevkit/Kerosene/pull/610)；該 PR 已關閉，並非 GitHub 直接合併。  
+*The release notes credit my cross-language search work (#610); the PR itself was closed rather than directly merged.*
+
+| 上游專案 / Upstream | 已提交工作 / Submitted work |
+| :--- | :--- |
+| [ECSHackWeek / impedance.py](https://github.com/ECSHackWeek/impedance.py) | [PR #344](https://github.com/ECSHackWeek/impedance.py/pull/344) · 盆地跳躍最佳化的無效數值試算處理。<br>Handling invalid numerical trials during basin-hopping; submitted work, validation ongoing. |
+| [ACDevkit / Kerosene](https://github.com/ACDevkit/Kerosene) | [#623](https://github.com/ACDevkit/Kerosene/pull/623) · 座標複製；[#619](https://github.com/ACDevkit/Kerosene/pull/619) · 翻譯回退；[#609](https://github.com/ACDevkit/Kerosene/pull/609) · 雙語模型名稱。<br>Coordinate copy, translation fallback and bilingual localization. |
+| [Panda-of-Axin / Freepaper](https://github.com/Panda-of-Axin/Freepaper) | [PR #2](https://github.com/Panda-of-Axin/Freepaper/pull/2) · 工作更新序列化與批次重新整理時的介面狀態。<br>Serialize task updates and preserve popup state during batch refreshes. |
 | [OpenAI / Codex](https://github.com/openai/codex) | [Issue #55028](https://github.com/openai/codex/issues/55028) · Windows CLI 模型清單與供應商錯誤回報。<br>Windows CLI model-catalog and provider error report. |
+| [ClawPanel](https://github.com/qingchencloud/clawpanel) | [Issue #244](https://github.com/qingchencloud/clawpanel/issues/244) · Windows Gateway 重複啟動問題回報。<br>Windows Gateway repeated-start issue report. |
 
-<sub>以上為實際提交的貢獻，不代表所有 PR 均已驗收或合併。<br>These are submitted contributions, not a claim that all PRs have been accepted or merged.</sub>
+<sub>以上是公開可追溯的提交與問題回報，不宣稱所有 PR 已驗收、合併或發佈。<br>Publicly traceable contributions and reports; no claim that all pull requests have been accepted, merged, or released.</sub>
 
-## ◇ 技能樹 ｜ Skill Tree
+## ◇ 05｜技能樹 · Skill Tree
 
-- **科研工具｜Research:** Python · NumPy · SciPy · Pandas · Matplotlib · MATLAB / Simulink（學習中 / learning）
-- **工程工具｜Engineering:** Git · TypeScript / JavaScript · 自動化測試 / Automated tests · 靜態網頁 / Static web apps
-- **工作流程｜Workflow:** 實驗 → 資料 → 建模 → 驗證 → 視覺化 → 文件  
+- **科研｜Research:** Python · NumPy · SciPy · Pandas · Matplotlib · MATLAB / Simulink（學習中 / learning）
+- **開發｜Development:** Git · TypeScript / JavaScript · Luau · 自動化測試 / Automated tests · 靜態網頁 / Static web apps
+- **方法｜Method:** 實驗 → 資料 → 建模 → 驗證 → 視覺化 → 文件  
   Experiment → Data → Model → Validate → Visualize → Document
 
 ---
