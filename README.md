@@ -21,6 +21,20 @@
 - 🧪 **工程方法｜Engineering:** 可重現的數值流程、資料驗證、測試與科研繪圖。 / Reproducible numerical workflows, data validation, testing and visualization.
 - 🌒 **興趣探索｜Exploration:** 用程式把各種好奇心變成自己的小工具。 / Building small tools that turn curiosity into practical experiments.
 
+<!-- recent-progress:start -->
+## ◇ 最新進展 · Recent Progress
+
+> **2026.12.31｜電池研究 × 開源工程 / Battery Research × Open-source Engineering**
+
+| 近期里程碑 / Milestone | 已確認狀態 / Verified status |
+| :--- | :--- |
+| 🔬 **[PyBaMM #6090](https://github.com/pybamm-team/PyBaMM/issues/6090#issuecomment-8255177930)** | 提出差分容量遲滯模型的歸一化分析；原議題作者認同建議，尚未合併。<br>Normalization analysis for differential-capacity hysteresis; the issue author supports the proposal; not merged. |
+| ⚡ **[PyBOP #1066](https://github.com/pybop-team/PyBOP/pull/1066)** | 新增單粒子模型（SPM）粒子半徑與擴散係數聯合辨識測試；待審查。<br>Joint particle-radius and diffusivity recovery test for the SPM; awaiting review. |
+| 🧪 **[impedance.py #344](https://github.com/ECSHackWeek/impedance.py/pull/344)** | 改善盆地跳躍最佳化中的無效數值試算處理；待上游驗收。<br>Robust handling of invalid numerical trials during basin-hopping; awaiting upstream acceptance. |
+| 🏅 **[Kerosene v0.15.6-alpha](https://github.com/ACDevkit/Kerosene/releases/tag/v0.15.6-alpha)** | 跨語系搜尋修正已納入版本，獲[共同作者署名](https://github.com/ACDevkit/Kerosene/commit/71221651296956a5dd7b8a76bd8f037fc5fdd833)。<br>Cross-language search fix released with co-author credit. |
+
+<!-- recent-progress:end -->
+
 ## ◇ 02｜自有專案 · Featured Projects
 
 | 專案 / Project | 領域 / What it does |
@@ -38,7 +52,7 @@
 
 | 領域 / Field | 探索內容 / Focus |
 | :--- | :--- |
-| **🔋 電池科研 · Battery Science** | 電化學阻抗、電池資料分析、科學計算。<br>[impedance.py](https://github.com/ECSHackWeek/impedance.py) · [Research Starter Kit](https://github.com/3150214587/Research-Starter-Kit) (fork). |
+| **🔋 電池科研 · Battery Science** | 電化學阻抗、電池資料分析、科學計算。<br>[PyBaMM](https://github.com/pybamm-team/PyBaMM) · [PyBOP](https://github.com/pybop-team/PyBOP) · [PyProBE](https://github.com/ImperialCollegeLondon/PyProBE) · [impedance.py](https://github.com/ECSHackWeek/impedance.py) · [Research Starter Kit](https://github.com/3150214587/Research-Starter-Kit) (fork). |
 | **🤖 AI 與開發工具 · AI & Developer Tools** | Agent、瀏覽器擴充功能、本機模型、研究工作流與自動化。<br>[OpenClaw](https://github.com/openclaw/openclaw) · [Gemini Voyager](https://github.com/3150214587/gemini-voyager) (fork) · [Qwen](https://github.com/QwenLM/Qwen3.8). |
 | **🎮 遊戲與硬體 · Gaming & Hardware** | 遊戲模組、本地化、效能探索、PC 硬體與穿戴裝置。<br>[Kerosene](https://github.com/ACDevkit/Kerosene) · [MiBandBLE](https://github.com/3150214587/MiBandBLE) (fork). |
 | **☯ 傳統文化與術數 · Traditional Culture & Divination** | 八字、紫微斗數、合婚與歷法排盤的數位化；個人命理平台正在私有開發中。<br>BaZi, Zi Wei Dou Shu, compatibility and calendar algorithms; a private personal platform in development. [ziwei-doushu](https://github.com/3150214587/ziwei-doushu) (fork). 傳統文化探索，並非科學預測。 / Cultural exploration, not scientific prediction. |
@@ -62,13 +76,16 @@
 
 ### 🏅 上游版本致謝 / Release credit
 
-[Kerosene v0.15.6-alpha](https://github.com/ACDevkit/Kerosene/releases/tag/v0.15.6-alpha) 的發佈紀錄列出我對跨語系搜尋的改進 [#610](https://github.com/ACDevkit/Kerosene/pull/610)；該 PR 已關閉，並非 GitHub 直接合併。  
-*The release notes credit my cross-language search work (#610); the PR itself was closed rather than directly merged.*
+[Kerosene v0.15.6-alpha](https://github.com/ACDevkit/Kerosene/releases/tag/v0.15.6-alpha) 已納入我對跨語系搜尋的改進 [#610](https://github.com/ACDevkit/Kerosene/pull/610)，並於[上游提交](https://github.com/ACDevkit/Kerosene/commit/71221651296956a5dd7b8a76bd8f037fc5fdd833) 獲共同作者署名；該 PR 經其他提交納入，並非 GitHub 直接合併。  
+*My cross-language search fix (#610) was adopted with co-author credit in an upstream commit; the PR was closed rather than directly merged.*
 
 | 上游專案 / Upstream | 已提交工作 / Submitted work |
 | :--- | :--- |
+| [PyBaMM](https://github.com/pybamm-team/PyBaMM) | [#6090](https://github.com/pybamm-team/PyBaMM/issues/6090) · 遲滯歸一化的數值實驗與量綱分析；[#5313](https://github.com/pybamm-team/PyBaMM/issues/5313) · 電壓驅動仿真範例。<br>Hysteresis normalization analysis and a voltage-driven simulation example. |
+| [PyBOP](https://github.com/pybop-team/PyBOP) | [PR #1066](https://github.com/pybop-team/PyBOP/pull/1066) · 聯合參數辨識測試（開放審查）。<br>Joint parameter-recovery regression test (open for review). |
+| [PyProBE](https://github.com/ImperialCollegeLondon/PyProBE) | [#423](https://github.com/ImperialCollegeLondon/PyProBE/issues/423) · 重現恆流工步篩選的取樣頻率敏感性。<br>Reproduced sampling-rate sensitivity in constant-current step selection. |
 | [ECSHackWeek / impedance.py](https://github.com/ECSHackWeek/impedance.py) | [PR #344](https://github.com/ECSHackWeek/impedance.py/pull/344) · 盆地跳躍最佳化的無效數值試算處理。<br>Handling invalid numerical trials during basin-hopping; submitted work, validation ongoing. |
-| [ACDevkit / Kerosene](https://github.com/ACDevkit/Kerosene) | [#623](https://github.com/ACDevkit/Kerosene/pull/623) · 座標複製；[#619](https://github.com/ACDevkit/Kerosene/pull/619) · 翻譯回退；[#609](https://github.com/ACDevkit/Kerosene/pull/609) · 雙語模型名稱。<br>Coordinate copy, translation fallback and bilingual localization. |
+| [ACDevkit / Kerosene](https://github.com/ACDevkit/Kerosene) | [#623](https://github.com/ACDevkit/Kerosene/pull/623) · 座標複製；[#619](https://github.com/ACDevkit/Kerosene/pull/619) · 翻譯回退；[#609](https://github.com/ACDevkit/Kerosene/pull/609) · 雙語模型名稱。<br>Coordinate copy, translation fallback and bilingual localization. <br>草稿 / Draft: [#666](https://github.com/ACDevkit/Kerosene/pull/666) 輪胎抓地力修正 / tire-grip selection; [#668](https://github.com/ACDevkit/Kerosene/pull/668) 動物夥伴 / animal companion. |
 | [Panda-of-Axin / Freepaper](https://github.com/Panda-of-Axin/Freepaper) | [PR #2](https://github.com/Panda-of-Axin/Freepaper/pull/2) · 工作更新序列化與批次重新整理時的介面狀態。<br>Serialize task updates and preserve popup state during batch refreshes. |
 | [OpenAI / Codex](https://github.com/openai/codex) | [Issue #55028](https://github.com/openai/codex/issues/55028) · Windows CLI 模型清單與供應商錯誤回報。<br>Windows CLI model-catalog and provider error report. |
 | [ClawPanel](https://github.com/qingchencloud/clawpanel) | [Issue #244](https://github.com/qingchencloud/clawpanel/issues/244) · Windows Gateway 重複啟動問題回報。<br>Windows Gateway repeated-start issue report. |
