@@ -31,6 +31,7 @@
 | 近期里程碑 / Milestone | 已確認狀態 / Verified status |
 | :--- | :--- |
 | 🔬 **[PyBaMM #6090](https://github.com/pybamm-team/PyBaMM/issues/6090#issuecomment-8255177930)** | 提出差分容量遲滯模型的歸一化分析；原議題作者認同建議，尚未合併。<br>Normalization analysis for differential-capacity hysteresis; the issue author supports the proposal; not merged. |
+| ⚡ **[cellpy #168](https://github.com/cellpy/cellpy-core/pull/168)** | 修正放電階段電流衰減方向判定，新增合成資料回歸測試；待審查。<br>Fix discharge-taper classification with synthetic regression tests; awaiting review. |
 | ⚡ **[PyBOP #1066](https://github.com/pybop-team/PyBOP/pull/1066)** | 新增單粒子模型（SPM）粒子半徑與擴散係數聯合辨識測試；待審查。<br>Joint particle-radius and diffusivity recovery test for the SPM; awaiting review. |
 | 🧪 **[impedance.py #344](https://github.com/ECSHackWeek/impedance.py/pull/344)** | 改善盆地跳躍最佳化中的無效數值試算處理；待上游驗收。<br>Robust handling of invalid numerical trials during basin-hopping; awaiting upstream acceptance. |
 | 🏅 **[Kerosene v0.15.6-alpha](https://github.com/ACDevkit/Kerosene/releases/tag/v0.15.6-alpha)** | 跨語系搜尋修正已納入版本，獲[共同作者署名](https://github.com/ACDevkit/Kerosene/commit/71221651296956a5dd7b8a76bd8f037fc5fdd833)。<br>Cross-language search fix released with co-author credit. |
@@ -54,7 +55,7 @@
 
 | 領域 / Field | 探索內容 / Focus |
 | :--- | :--- |
-| **🔋 電池科研 · Battery Science** | 電化學阻抗、電池資料分析、科學計算。<br>[PyBaMM](https://github.com/pybamm-team/PyBaMM) · [PyBOP](https://github.com/pybop-team/PyBOP) · [PyProBE](https://github.com/ImperialCollegeLondon/PyProBE) · [impedance.py](https://github.com/ECSHackWeek/impedance.py) · [Research Starter Kit](https://github.com/3150214587/Research-Starter-Kit) (fork). |
+| **🔋 電池科研 · Battery Science** | 電化學阻抗、電池資料分析、科學計算。<br>[PyBaMM](https://github.com/pybamm-team/PyBaMM) · [PyBOP](https://github.com/pybop-team/PyBOP) · [PyProBE](https://github.com/ImperialCollegeLondon/PyProBE) · [cellpy](https://github.com/cellpy/cellpy-core) · [impedance.py](https://github.com/ECSHackWeek/impedance.py) · [Research Starter Kit](https://github.com/3150214587/Research-Starter-Kit) (fork). |
 | **🤖 AI 與開發工具 · AI & Developer Tools** | Agent、瀏覽器擴充功能、本機模型、研究工作流與自動化。<br>[OpenClaw](https://github.com/openclaw/openclaw) · [Gemini Voyager](https://github.com/3150214587/gemini-voyager) (fork) · [Qwen](https://github.com/QwenLM/Qwen3.8). |
 | **🎮 遊戲與硬體 · Gaming & Hardware** | 遊戲模組、本地化、效能探索、PC 硬體與穿戴裝置。<br>[Kerosene](https://github.com/ACDevkit/Kerosene) · [MiBandBLE](https://github.com/3150214587/MiBandBLE) (fork). |
 | **☯ 傳統文化與術數 · Traditional Culture & Divination** | 八字、紫微斗數、合婚與歷法排盤的數位化；個人命理平台正在私有開發中。<br>BaZi, Zi Wei Dou Shu, compatibility and calendar algorithms; a private personal platform in development. [ziwei-doushu](https://github.com/3150214587/ziwei-doushu) (fork). 傳統文化探索，並非科學預測。 / Cultural exploration, not scientific prediction. |
@@ -84,10 +85,12 @@
 | 上游專案 / Upstream | 已提交工作 / Submitted work |
 | :--- | :--- |
 | [PyBaMM](https://github.com/pybamm-team/PyBaMM) | [#6090](https://github.com/pybamm-team/PyBaMM/issues/6090) · 遲滯歸一化的數值實驗與量綱分析；[#5313](https://github.com/pybamm-team/PyBaMM/issues/5313) · 電壓驅動仿真範例。<br>Hysteresis normalization analysis and a voltage-driven simulation example. |
-| [PyBOP](https://github.com/pybop-team/PyBOP) | [PR #1066](https://github.com/pybop-team/PyBOP/pull/1066) · 聯合參數辨識測試（開放審查）。<br>Joint parameter-recovery regression test (open for review). |
+| [cellpy](https://github.com/cellpy/cellpy-core) | [PR #168](https://github.com/cellpy/cellpy-core/pull/168) · 修正放電電流衰減方向判定（開放審查）。<br>Discharge-taper classification fix with regression coverage (open). |
+| [PyBOP](https://github.com/pybop-team/PyBOP) | [PR #1066](https://github.com/pybop-team/PyBOP/pull/1066) · 聯合參數辨識測試（開放審查）；[#93](https://github.com/pybop-team/PyBOP/issues/93) · 靈敏度與參數可辨識性分析。<br>Joint parameter-recovery regression test and identifiability analysis (open for review). |
 | [PyProBE](https://github.com/ImperialCollegeLondon/PyProBE) | [#423](https://github.com/ImperialCollegeLondon/PyProBE/issues/423) · 重現恆流工步篩選的取樣頻率敏感性。<br>Reproduced sampling-rate sensitivity in constant-current step selection. |
-| [ECSHackWeek / impedance.py](https://github.com/ECSHackWeek/impedance.py) | [PR #344](https://github.com/ECSHackWeek/impedance.py/pull/344) · 盆地跳躍最佳化的無效數值試算處理。<br>Handling invalid numerical trials during basin-hopping; submitted work, validation ongoing. |
+| [ECSHackWeek / impedance.py](https://github.com/ECSHackWeek/impedance.py) | [PR #344](https://github.com/ECSHackWeek/impedance.py/pull/344) · 盆地跳躍最佳化的無效數值試算處理；[#336](https://github.com/ECSHackWeek/impedance.py/issues/336) · 合成資料重現與有界最佳化分析。<br>Handling invalid numerical trials during basin-hopping and reproducible optimization analysis; validation ongoing. |
 | [ACDevkit / Kerosene](https://github.com/ACDevkit/Kerosene) | [#623](https://github.com/ACDevkit/Kerosene/pull/623) · 座標複製；[#619](https://github.com/ACDevkit/Kerosene/pull/619) · 翻譯回退；[#609](https://github.com/ACDevkit/Kerosene/pull/609) · 雙語模型名稱。<br>Coordinate copy, translation fallback and bilingual localization. <br>草稿 / Draft: [#666](https://github.com/ACDevkit/Kerosene/pull/666) 輪胎抓地力修正 / tire-grip selection; [#668](https://github.com/ACDevkit/Kerosene/pull/668) 動物夥伴 / animal companion. |
+| [aVIary Registry](https://github.com/CrumbleCode/aVIary-registry) | [#396](https://github.com/CrumbleCode/aVIary-registry/issues/396) · Traffic Plow 早期版本已納入目錄；12 月 31 日提交新版本更新資訊。<br>Earlier release listed in the registry; updated release information on December 31. |
 | [Panda-of-Axin / Freepaper](https://github.com/Panda-of-Axin/Freepaper) | [PR #2](https://github.com/Panda-of-Axin/Freepaper/pull/2) · 工作更新序列化與批次重新整理時的介面狀態。<br>Serialize task updates and preserve popup state during batch refreshes. |
 | [OpenAI / Codex](https://github.com/openai/codex) | [Issue #55028](https://github.com/openai/codex/issues/55028) · Windows CLI 模型清單與供應商錯誤回報。<br>Windows CLI model-catalog and provider error report. |
 | [ClawPanel](https://github.com/qingchencloud/clawpanel) | [Issue #244](https://github.com/qingchencloud/clawpanel/issues/244) · Windows Gateway 重複啟動問題回報。<br>Windows Gateway repeated-start issue report. |
