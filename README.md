@@ -8,7 +8,7 @@
 **以工程方法理解世界，用程式實現好奇心。**  
 *Understand the world through engineering. Make curiosity tangible through code.*
 
-<img src="assets/field-map.svg" width="100%" alt="六大探索領域：電池科研、AI 工具、遊戲、傳統文化、金融科技、生活與數位創作">
+<img src="assets/mission-control.svg" width="100%" alt="黑金琥珀研究所任務控制台 | Amber Lab Mission Control: battery science, AI, gaming, culture, fintech, creative tech">
 
 </div>
 
@@ -22,9 +22,11 @@
 - 🌒 **興趣探索｜Exploration:** 用程式把各種好奇心變成自己的小工具。 / Building small tools that turn curiosity into practical experiments.
 
 <!-- recent-progress:start -->
-## ◇ 最新進展 · Recent Progress
+## ◈ 任務紀錄 · Contribution Log
 
 > **2026.12.31｜電池研究 × 開源工程 / Battery Research × Open-source Engineering**
+>
+> 🏅 已採納 / Adopted　　🔬 同行交流 / Peer discussion　　⚡ 待審 / Awaiting review
 
 | 近期里程碑 / Milestone | 已確認狀態 / Verified status |
 | :--- | :--- |
